@@ -41,3 +41,16 @@ htmlcov/
 .DS_Store
 Thumbs.db
 *.log
+
+# Presentations, Reports, Screenshots & Diagram Generators
+*.pptx
+*.docx
+*screenshot*/
+*screen shot*/
+scripts/
+reports/figures_chatbot/
+reports/figures/dfd_*.png
+reports/figures/er_diagram*.png
+reports/figures/use_case*.png
+PPT_*.md
+PROJECT_REPORT_*.md
